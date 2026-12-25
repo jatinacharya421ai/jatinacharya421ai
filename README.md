@@ -13,6 +13,23 @@
 <tr>
 <td width="40%" valign="top">
 
+<a href="https://github.com/jatinacharya421ai/benchmate"><img src="assets/benchmate-answer.webp" width="100%" alt="BenchMate answering a question about a lost heartbeat at 80%, with the run it simulated, the fault code and a chart" /></a>
+
+</td>
+<td width="60%" valign="top">
+
+#### 🤖 [BenchMate](https://github.com/jatinacharya421ai/benchmate)
+Ask a motor testbench what would happen, and get an answer backed by a test it just ran.
+
+One chat box sends each question to one of three **agents**, each limited to its own tools: run a simulated test on SENTINEL's C controller, query stored runs in **SQLite**, or search notes with **BM25**. Answers cite the run and time they came from. Uses **Gemini function calling**, with fixed rules as a fallback.
+
+`Python` `FastAPI` `SQLite` `Gemini` `C` `Docker`
+
+</td>
+</tr>
+<tr>
+<td width="40%" valign="top">
+
 <a href="https://jatinacharya421ai.github.io/sentinel/"><img src="assets/testbench.webp" width="100%" alt="The SENTINEL testbench: controller boards, motor and wheel, relay and emergency stop" /></a>
 
 </td>
@@ -52,8 +69,12 @@ I wrote the robot's software in C and set up its Wi-Fi link. Presented at **Sync
 
 ### 📚 Learning
 
-- **Python, SQL and DSA:** [150+ exercises solved in public](https://github.com/jatinacharya421ai/neetcode-submissions), most recently linked lists and stacks
+- **DSA, SQL, Python and OOP:** [150+ exercises solved in public](https://github.com/jatinacharya421ai/neetcode-submissions), most recently linked lists and stacks
 - **IBM certificates (2026):** Python for Data Science, AI & Development · Generative AI: Prompt Engineering Basics · Generative AI: Introduction and Applications · Introduction to AI
+
+### 🏅 Achievements
+
+- 3rd, State English Debate Competition · 5th, State Badminton Championship
 
 ### Practice
 
