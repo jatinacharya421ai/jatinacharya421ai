@@ -7,39 +7,38 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 TURNS = [
-    ("Who is Jatin?",
-     "A third-year Cyber Physical Systems student at Manipal Institute of Technology, "
-     "writing software for machines in C and Python."),
-    ("What has he built?",
-     "SENTINEL, a motor controller that knows when to doubt its sensors, "
-     "and IrriGo, a robot that waters only the dry parts of a field."),
-    ("What is he learning now?",
-     "Data structures and algorithms in Python, solved in public on GitHub, "
-     "and generative AI through IBM's courses."),
+    ("Who is Jatin?", "Chat",
+     "A third-year student at Manipal Institute of Technology who builds software and AI apps "
+     "in Python and SQL. He interned at Anugat AI, working on a college chatbot."),
+    ("What has he built?", "Code",
+     "Askora AI, one chat with eight AI specialists, live on Google Cloud. PulseMetrics, a tested "
+     "PostgreSQL data warehouse. And SENTINEL, which uses machine learning to watch a real motor."),
+    ("Is he looking for a role?", "Search",
+     "Yes, software development and AI/ML internships. Email or LinkedIn will reach him."),
 ]
 
 THEMES = {
-    "dark": dict(bg="#0b0b0c", bar="#161618", text="#f2f2f2", muted="#8b8b90", user="#26262a", accent="#7fd08a"),
-    "light": dict(bg="#ffffff", bar="#f4f4f5", text="#18181b", muted="#71717a", user="#ececef", accent="#2f7d3b"),
+    "dark": dict(bg="#0b0b0c", bar="#161618", text="#f2f2f2", muted="#8b8b90", user="#26262a", accent="#4fc3dc"),
+    "light": dict(bg="#ffffff", bar="#f4f4f5", text="#18181b", muted="#71717a", user="#ececef", accent="#0b6e85"),
 }
 
-W, H = 600, 352
+W, H = 600, 372
 
 
 def svg(t):
     rows, at = [], 0.3
-    for q, a in TURNS:
+    for q, who, a in TURNS:
         rows.append(f'<div class="u in" style="animation-delay:{at:.1f}s"><span>{q}</span></div>')
         dots_at, reply_at = at + 0.5, at + 1.6
         rows.append(
             '<div class="slot">'
             f'<div class="dots" style="animation-delay:{dots_at:.1f}s"><i></i><i></i><i></i></div>'
-            f'<div class="b in" style="animation-delay:{reply_at:.1f}s">{a}</div>'
+            f'<div class="b in" style="animation-delay:{reply_at:.1f}s"><div class="r">{who}</div>{a}</div>'
             "</div>"
         )
         at = reply_at + 1.3
     body = "".join(rows)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="A chat: who is Jatin, what has he built, what is he learning now">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="A chat: who is Jatin, what has he built, is he looking for a role">
 <style>
 .w{{width:{W}px;height:{H}px;background:{t['bg']};color:{t['text']};font:13px/1.45 -apple-system,'Segoe UI',Inter,Ubuntu,Helvetica,Arial,sans-serif;border-radius:12px;overflow:hidden;box-sizing:border-box}}
 .top{{display:flex;justify-content:space-between;align-items:center;padding:9px 16px;background:{t['bar']};font-size:13px}}
@@ -59,7 +58,7 @@ def svg(t):
 @media (prefers-reduced-motion:reduce){{.in{{animation:none;opacity:1}}.dots{{display:none}}}}
 </style>
 <foreignObject width="{W}" height="{H}"><div xmlns="http://www.w3.org/1999/xhtml" class="w">
-<div class="top"><b>Jatin Acharya</b><span>Cyber Physical Systems, MIT Manipal</span></div>
+<div class="top"><b>Askora AI</b><span>Ask about Jatin</span></div>
 <div class="c">{body}</div>
 </div></foreignObject>
 </svg>

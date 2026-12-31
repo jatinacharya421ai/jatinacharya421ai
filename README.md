@@ -1,7 +1,7 @@
 <a href="https://jatinacharya421ai.github.io">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/chat-dark.svg" />
-    <img src="assets/chat-light.svg" width="600" alt="A chat. Who is Jatin? A third-year Cyber Physical Systems student at Manipal Institute of Technology. What has he built? SENTINEL, a motor controller that knows when to doubt its sensors, and IrriGo, a robot that waters only the dry parts of a field. What is he learning now? Data structures and algorithms in Python, and generative AI." />
+    <img src="assets/chat-light.svg" width="600" alt="A chat with Askora AI. Who is Jatin? A third-year student at Manipal Institute of Technology who builds software and AI apps in Python and SQL, and interned at Anugat AI, working on a college chatbot. What has he built? Askora AI, one chat with eight AI specialists, live on Google Cloud. PulseMetrics, a tested PostgreSQL data warehouse. And SENTINEL, which uses machine learning to watch a real motor. Is he looking for a role? Yes, software development and AI/ML internships." />
   </picture>
 </a>
 
