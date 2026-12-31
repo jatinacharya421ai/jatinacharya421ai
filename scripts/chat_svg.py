@@ -7,14 +7,12 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 TURNS = [
-    ("Who is Jatin?", "Chat",
-     "A third-year student at Manipal Institute of Technology who builds software and AI apps "
-     "in Python and SQL. He interned at Anugat AI, working on a college chatbot."),
-    ("What has he built?", "Code",
-     "Askora AI, one chat with eight AI specialists, live on Google Cloud. PulseMetrics, a tested "
-     "PostgreSQL data warehouse. And SENTINEL, which uses machine learning to watch a real motor."),
-    ("Is he looking for a role?", "Search",
-     "Yes, software development and AI/ML internships. Email or LinkedIn will reach him."),
+    ('Who is Jatin?', "Chat · 1 credit",
+     'A software and AI developer, studying at Manipal Institute of Technology. He specialises in FastAPI and builds AI apps in Python, from first API to live app.'),
+    ('What has he built?', "Chat · 1 credit",
+     "Me, for example. I'm Askora AI, eight AI specialists in one chat. He also built PulseMetrics, a PostgreSQL revenue warehouse, and co-built SENTINEL, which uses machine learning to flag unusual motor behaviour."),
+    ('Is he open to work?', "Chat · 1 credit",
+     'Yes, and ready to start. He has interned at Anugat AI on a college chatbot, and is looking for software and AI roles. Recruiters, message him on LinkedIn or by email.'),
 ]
 
 THEMES = {
@@ -22,7 +20,7 @@ THEMES = {
     "light": dict(bg="#ffffff", bar="#f4f4f5", text="#18181b", muted="#71717a", user="#ececef", accent="#0b6e85"),
 }
 
-W, H = 600, 372
+W, H = 600, 376
 
 
 def svg(t):
@@ -38,7 +36,7 @@ def svg(t):
         )
         at = reply_at + 1.3
     body = "".join(rows)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="A chat: who is Jatin, what has he built, is he looking for a role">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="A chat: who is Jatin, what has he built, is he open to work">
 <style>
 .w{{width:{W}px;height:{H}px;background:{t['bg']};color:{t['text']};font:13px/1.45 -apple-system,'Segoe UI',Inter,Ubuntu,Helvetica,Arial,sans-serif;border-radius:12px;overflow:hidden;box-sizing:border-box}}
 .top{{display:flex;justify-content:space-between;align-items:center;padding:9px 16px;background:{t['bar']};font-size:13px}}

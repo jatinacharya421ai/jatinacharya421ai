@@ -1,7 +1,7 @@
-<a href="https://jatinacharya421ai.github.io">
+<a href="https://askora-gateway-975897953405.us-central1.run.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/chat-dark.svg" />
-    <img src="assets/chat-light.svg" width="600" alt="A chat with Askora AI. Who is Jatin? A third-year student at Manipal Institute of Technology who builds software and AI apps in Python and SQL, and interned at Anugat AI, working on a college chatbot. What has he built? Askora AI, one chat with eight AI specialists, live on Google Cloud. PulseMetrics, a tested PostgreSQL data warehouse. And SENTINEL, which uses machine learning to watch a real motor. Is he looking for a role? Yes, software development and AI/ML internships." />
+    <img src="assets/chat-light.svg" width="600" alt="A chat with Askora AI. Who is Jatin? A software and AI developer, studying at Manipal Institute of Technology. He specialises in FastAPI and builds AI apps in Python, from first API to live app. What has he built? Me, for example. I'm Askora AI, eight AI specialists in one chat. He also built PulseMetrics, a PostgreSQL revenue warehouse, and co-built SENTINEL, which uses machine learning to flag unusual motor behaviour. Is he open to work? Yes, and ready to start. He has interned at Anugat AI on a college chatbot, and is looking for software and AI roles. Recruiters, message him on LinkedIn or by email." />
   </picture>
 </a>
 
@@ -86,14 +86,18 @@ I wrote the robot's software in C and set up its Wi-Fi link. Presented at **Sync
 
 ### 📚 Learning
 
-- **DSA, SQL, Python and OOP:** [150+ exercises solved in public](https://github.com/jatinacharya421ai/neetcode-submissions), most recently linked lists and stacks
-- **IBM certificates (2026):** Python for Data Science, AI & Development · Generative AI: Prompt Engineering Basics · Generative AI: Introduction and Applications · Introduction to AI
+- **AI apps:** LangGraph agents, document search (RAG) and FastAPI services, learned by building [Askora AI](https://github.com/jatinacharya421ai/Askora-AI)
+- **Data and SQL:** window functions, star schemas and automated data checks, learned by building [PulseMetrics](https://github.com/jatinacharya421ai/pulsemetrics-saas-analytics)
+- **Problem solving:** [150+ exercises in DSA, SQL, Python and OOP](https://github.com/jatinacharya421ai/neetcode-submissions), solved in public, most recently linked lists and stacks
+- **IBM certificates (2026):** [Python for Data Science, AI & Development](https://www.coursera.org/account/accomplishments/verify/HJ1ZXYK6EOLU) · [Generative AI: Prompt Engineering Basics](https://www.coursera.org/account/accomplishments/verify/BF4AHYZD4TAE) · [Generative AI: Introduction and Applications](https://www.coursera.org/account/accomplishments/verify/3571001GD7Y3) · [Introduction to Artificial Intelligence](https://www.coursera.org/account/accomplishments/verify/CFE425O7YSOP)
 
 ### 🏅 Achievements
 
-- 3rd, State English Debate Competition · 5th, State Badminton Championship
+- **Finalist, Paytm Build for India AI Hackathon:** reached the finale with Merchant Save Desk (Track 03)
+- **3rd place,** State English Debate Competition
+- **5th place,** State Badminton Championship
 
-### Practice
+### 🐍 GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jatinacharya421ai/jatinacharya421ai/output/github-snake-dark.svg" />
