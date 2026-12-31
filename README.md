@@ -13,17 +13,34 @@
 <tr>
 <td width="40%" valign="top">
 
-<a href="https://github.com/jatinacharya421ai/benchmate"><img src="assets/benchmate-answer.webp" width="100%" alt="BenchMate answering a question about a lost heartbeat at 80%, with the run it simulated, the fault code and a chart" /></a>
+<a href="https://github.com/jatinacharya421ai/Askora-AI"><img src="assets/askora-code.webp" width="100%" alt="Askora AI building a pomodoro timer and running it in the live preview" /></a>
 
 </td>
 <td width="60%" valign="top">
 
-#### 🤖 [BenchMate](https://github.com/jatinacharya421ai/benchmate)
-Ask a motor testbench what would happen, and get an answer backed by a test it just ran.
+#### 💬 [Askora AI](https://github.com/jatinacharya421ai/Askora-AI)
+One chat, eight AI specialists. Ask a question or attach a file, and the right one picks it up.
 
-One chat box sends each question to one of three **agents**, each limited to its own tools: run a simulated test on SENTINEL's C controller, query stored runs in **SQLite**, or search notes with **BM25**. Answers cite the run and time they came from. Uses **Gemini function calling**, with fixed rules as a fallback.
+A **LangGraph** router chooses between chat, web search, code, PDF reports, slides, images, picture questions and answers from your own documents. Separate **FastAPI** services handle sign-in, chats and credits, with **PostgreSQL** behind them. Simultaneous requests can't spend the same credits twice.
 
-`Python` `FastAPI` `SQLite` `Gemini` `C` `Docker`
+`Python` `FastAPI` `LangGraph` `Gemini` `React` `PostgreSQL` `Redis` `Docker`
+
+</td>
+</tr>
+<tr>
+<td width="40%" valign="top">
+
+<a href="https://github.com/jatinacharya421ai/pulsemetrics-saas-analytics"><img src="assets/pulsemetrics-mrr.webp" width="100%" alt="Line chart of monthly recurring revenue in the generated data, rising from $81,700 in January 2024 to $255,650 in December 2025" /></a>
+
+</td>
+<td width="60%" valign="top">
+
+#### 📊 [PulseMetrics](https://github.com/jatinacharya421ai/pulsemetrics-saas-analytics)
+A revenue data warehouse for a subscription business, from raw files to monthly reports.
+
+It loads 123,801 generated rows through **bronze, silver and gold** layers and accounts for every one as accepted, duplicate or rejected. SQL reports cover recurring revenue, churn, retention and customer segments, and a simulator shows what a different churn rate would mean. Checked by 192 automated SQL tests.
+
+`PostgreSQL` `SQL` `Python` `Docker` `Star schema` `Data quality`
 
 </td>
 </tr>
